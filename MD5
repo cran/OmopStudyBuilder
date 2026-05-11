@@ -1,9 +1,9 @@
-1ae8a09aeef1009ab57d773705709086 *DESCRIPTION
+1f1f0e73b5426a4e8c53b54a3659fa61 *DESCRIPTION
 8a3839c8c4d8340922188f73cda701dd *NAMESPACE
 c6e9b4c75d9283fcead2e2fd56401168 *R/OmopStudyBuilder-package.R
 63b20e64b0bfb08a70ee8cec6dd55890 *R/dockerWrapper.R
 cc4c9d9346eff9d3c4b0a61acadfd307 *R/initStudy.R
-be8744bc038e0e5271d824f49e45748e *R/linkGitHub.R
+7057817dbcf0d18c713dd7190045c645 *R/linkGitHub.R
 695ed604b4e3b3fc0d4f0927e5c2bbb9 *R/reviewStudy.R
 09435a24104c40581ed1d7cd7a770a4c *README.md
 e853cdad49287cb0aaf6fe1139fcf286 *build/vignette.rds
@@ -72,7 +72,7 @@ c1e54ad460602c12ac10b31c72bfb9be *man/verifyImageExists.Rd
 10892cef4a8e50f53989e71fc9951876 *tests/testthat.R
 9ce42c0422539d07ab86b61f3c60a5a6 *tests/testthat/test-dockerWrapper.R
 09b6058c651561fdefd0a3bed9604abd *tests/testthat/test-initStudy.R
-d54e315200c12a60e58ccb3431a9053d *tests/testthat/test-linkGitHub.R
+eee722fe5f1e5eee994aceba621c7ef6 *tests/testthat/test-linkGitHub.R
 8d6d2d1d5c4c643e45dce117bd59defb *tests/testthat/test-reviewStudy.R
 ae84d18b9885a8af82b6ac72ee9cc107 *vignettes/dockerWrapper.Rmd
 4483ef8231c1f010c0862a6ca09728c8 *vignettes/initStudy.Rmd
